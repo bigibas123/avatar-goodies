@@ -82,7 +82,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -115,7 +115,6 @@ MonoBehaviour:
         globalParams:
         - etvr_recalibrate
         - etvr_recenter
-        allNonsyncedAreGlobal: 0
         ignoreSaved: 0
         toggleParam: 
         rootObjOverride: {fileID: 0}
@@ -129,8 +128,10 @@ MonoBehaviour:
         faceTrackingParameterBehaviors: []
         visemeDampenMode: 0
         visemeDampenAmount: 1
+        disableAvatarDescriptorEyeBoneRotation: 0
         injectSpsDepthParam: 
         injectSpsVelocityParam: 
+        allNonsyncedAreGlobal: 0
         controller:
           version: 1
           fileID: 0
@@ -199,7 +200,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -260,7 +261,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -288,7 +289,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -315,7 +316,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -379,7 +380,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -408,7 +409,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -470,7 +471,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -497,7 +498,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -573,7 +574,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -634,7 +635,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -672,7 +673,6 @@ MonoBehaviour:
             objRef: {fileID: 11400000, guid: dd76181e177ca64419ff807bdeef8eb7, type: 2}
         smoothedPrms: []
         globalParams: []
-        allNonsyncedAreGlobal: 0
         ignoreSaved: 0
         toggleParam: 
         rootObjOverride: {fileID: 0}
@@ -686,8 +686,10 @@ MonoBehaviour:
         faceTrackingParameterBehaviors: []
         visemeDampenMode: 0
         visemeDampenAmount: 1
+        disableAvatarDescriptorEyeBoneRotation: 0
         injectSpsDepthParam: 
         injectSpsVelocityParam: 
+        allNonsyncedAreGlobal: 0
         controller:
           version: 1
           fileID: 0
@@ -756,7 +758,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -888,7 +890,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -1203,7 +1205,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
@@ -1232,7 +1234,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1454.0
+  vrcfuryVersion: 1.1533.0
   somethingIsBroken: 0
   config:
     features: []
